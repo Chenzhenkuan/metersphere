@@ -1,0 +1,46 @@
+{
+  "overview": {
+    "review_time": "2026-04-14 03:09:16",
+    "test_cases_count": 4,
+    "compliant_count": 2,
+    "non_compliant_count": 2,
+    "compliance_rate": 50.0
+  },
+  "issues": [
+    {
+      "issue_id": "ISSUE_3_005",
+      "case_id": 3,
+      "case_title": "测试系统性能",
+      "description": "测试用例缺少安全要求关联",
+      "severity": "high",
+      "standard": "ISO 262262",
+      "recommendation": "关联相关的安全要求"
+    },
+    {
+      "issue_id": "ISSUE_3_006",
+      "case_id": 3,
+      "case_title": "测试系统性能",
+      "description": "测试用例缺少风险等级",
+      "severity": "medium",
+      "standard": "ISO 262262",
+      "recommendation": "添加风险等级信息"
+    },
+    {
+      "issue_id": "ISSUE_4_007",
+      "case_id": 4,
+      "case_title": "测试安全访问控制",
+      "description": "测试用例缺少需求关联",
+      "severity": "high",
+      "standard": "ASPICE",
+      "recommendation": "关联相关的需求"
+    }
+  ],
+  "recommendations": [
+    "测试用例缺少安全要求关联（发现 1 次）",
+    "测试用例缺少风险等级（发现 1 次）",
+    "测试用例缺少需求关联（发现 1 次）",
+    "建议按照标准要求完善测试用例文档",
+    "建议在测试用例中明确关联相关的需求和安全要求",
+    "建议为测试用例添加详细的测试步骤和明确的预期结果"
+  ]
+}
